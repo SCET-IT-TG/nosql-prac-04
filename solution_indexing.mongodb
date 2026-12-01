@@ -1,0 +1,9 @@
+// Practical 04: MongoDB Advanced Indexing & Performance
+// Required DB: movieDB | Required Collection: movies
+
+use movieDB;
+
+// TODO 1: Insert at least 15 movie docs with title, rating, year, director, plot
+// TODO 2: Run .explain('executionStats') before creating indexes
+// TODO 3: Create indexes: { rating: 1 }, { year: 1 }, { director: 1, year: 1 }, { plot: 'text' }
+// TODO 4: Re-run .explain('executionStats') — DO NOT call dropIndex()
